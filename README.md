@@ -30,7 +30,7 @@ A scheme is a kind of grouping, such as topics.
 | `names` | The category's name in English (`en`), Russian (`ru`) and Lithuanian (`lt`). |
 | `members` | The member words in the category's own order. Each has `text`, the base form in Lithuanian letters, with stress marks where they are known, and `pos`, its part of speech. |
 
-A member is a word, not a dictionary entry: a category may name words that the dictionary [lt-dictionary](https://github.com/ilia-shi/lt-dictionary) does not have yet.
+A member is a word, not a dictionary entry: a category may name words that the dictionary [lt-dictionary](https://github.com/lt-dictionary/lt-dictionary) does not have yet.
 
 ## Licence
 
