@@ -1,0 +1,40 @@
+{
+	"id": "weekdays",
+	"scheme": "topic",
+	"position": 7,
+	"names": {
+		"en": "Days of the week",
+		"ru": "Дни недели",
+		"lt": "Savaitės dienos"
+	},
+	"members": [
+		{
+			"text": "pirmadienis",
+			"pos": "noun"
+		},
+		{
+			"text": "antradienis",
+			"pos": "noun"
+		},
+		{
+			"text": "trečiadienis",
+			"pos": "noun"
+		},
+		{
+			"text": "ketvirtadienis",
+			"pos": "noun"
+		},
+		{
+			"text": "penktadienis",
+			"pos": "noun"
+		},
+		{
+			"text": "šeštadienis",
+			"pos": "noun"
+		},
+		{
+			"text": "sekmadienis",
+			"pos": "noun"
+		}
+	]
+}

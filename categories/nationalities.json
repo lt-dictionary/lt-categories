@@ -1,0 +1,332 @@
+{
+	"id": "nationalities",
+	"scheme": "topic",
+	"position": 5,
+	"names": {
+		"en": "Nationalities",
+		"ru": "Национальности",
+		"lt": "Tautybės"
+	},
+	"members": [
+		{
+			"text": "lietuvis",
+			"pos": "noun"
+		},
+		{
+			"text": "lietuvė",
+			"pos": "noun"
+		},
+		{
+			"text": "latvis",
+			"pos": "noun"
+		},
+		{
+			"text": "latvė",
+			"pos": "noun"
+		},
+		{
+			"text": "estas",
+			"pos": "noun"
+		},
+		{
+			"text": "estė",
+			"pos": "noun"
+		},
+		{
+			"text": "lenkas",
+			"pos": "noun"
+		},
+		{
+			"text": "lenkė",
+			"pos": "noun"
+		},
+		{
+			"text": "baltarusis",
+			"pos": "noun"
+		},
+		{
+			"text": "baltarusė",
+			"pos": "noun"
+		},
+		{
+			"text": "rusas",
+			"pos": "noun"
+		},
+		{
+			"text": "rusė",
+			"pos": "noun"
+		},
+		{
+			"text": "airis",
+			"pos": "noun"
+		},
+		{
+			"text": "airė",
+			"pos": "noun"
+		},
+		{
+			"text": "austras",
+			"pos": "noun"
+		},
+		{
+			"text": "austrė",
+			"pos": "noun"
+		},
+		{
+			"text": "belgas",
+			"pos": "noun"
+		},
+		{
+			"text": "belgė",
+			"pos": "noun"
+		},
+		{
+			"text": "bulgaras",
+			"pos": "noun"
+		},
+		{
+			"text": "bulgarė",
+			"pos": "noun"
+		},
+		{
+			"text": "čekas",
+			"pos": "noun"
+		},
+		{
+			"text": "čekė",
+			"pos": "noun"
+		},
+		{
+			"text": "danas",
+			"pos": "noun"
+		},
+		{
+			"text": "danė",
+			"pos": "noun"
+		},
+		{
+			"text": "graikas",
+			"pos": "noun"
+		},
+		{
+			"text": "graikė",
+			"pos": "noun"
+		},
+		{
+			"text": "ispanas",
+			"pos": "noun"
+		},
+		{
+			"text": "ispanė",
+			"pos": "noun"
+		},
+		{
+			"text": "italas",
+			"pos": "noun"
+		},
+		{
+			"text": "italė",
+			"pos": "noun"
+		},
+		{
+			"text": "kiprietis",
+			"pos": "noun"
+		},
+		{
+			"text": "kiprietė",
+			"pos": "noun"
+		},
+		{
+			"text": "kroatas",
+			"pos": "noun"
+		},
+		{
+			"text": "kroatė",
+			"pos": "noun"
+		},
+		{
+			"text": "liuksemburgietis",
+			"pos": "noun"
+		},
+		{
+			"text": "liuksemburgietė",
+			"pos": "noun"
+		},
+		{
+			"text": "maltietis",
+			"pos": "noun"
+		},
+		{
+			"text": "maltietė",
+			"pos": "noun"
+		},
+		{
+			"text": "nyderlandas",
+			"pos": "noun"
+		},
+		{
+			"text": "nyderlandė",
+			"pos": "noun"
+		},
+		{
+			"text": "portugalas",
+			"pos": "noun"
+		},
+		{
+			"text": "portugalė",
+			"pos": "noun"
+		},
+		{
+			"text": "prancūzas",
+			"pos": "noun"
+		},
+		{
+			"text": "prancūzė",
+			"pos": "noun"
+		},
+		{
+			"text": "rumunas",
+			"pos": "noun"
+		},
+		{
+			"text": "rumunė",
+			"pos": "noun"
+		},
+		{
+			"text": "slovakas",
+			"pos": "noun"
+		},
+		{
+			"text": "slovakė",
+			"pos": "noun"
+		},
+		{
+			"text": "slovėnas",
+			"pos": "noun"
+		},
+		{
+			"text": "slovėnė",
+			"pos": "noun"
+		},
+		{
+			"text": "suomis",
+			"pos": "noun"
+		},
+		{
+			"text": "suomė",
+			"pos": "noun"
+		},
+		{
+			"text": "švedas",
+			"pos": "noun"
+		},
+		{
+			"text": "švedė",
+			"pos": "noun"
+		},
+		{
+			"text": "vengras",
+			"pos": "noun"
+		},
+		{
+			"text": "vengrė",
+			"pos": "noun"
+		},
+		{
+			"text": "vokietis",
+			"pos": "noun"
+		},
+		{
+			"text": "vokietė",
+			"pos": "noun"
+		},
+		{
+			"text": "ukrainietis",
+			"pos": "noun"
+		},
+		{
+			"text": "ukrainietė",
+			"pos": "noun"
+		},
+		{
+			"text": "britas",
+			"pos": "noun"
+		},
+		{
+			"text": "britė",
+			"pos": "noun"
+		},
+		{
+			"text": "norvegas",
+			"pos": "noun"
+		},
+		{
+			"text": "norvegė",
+			"pos": "noun"
+		},
+		{
+			"text": "šveicaras",
+			"pos": "noun"
+		},
+		{
+			"text": "šveicarė",
+			"pos": "noun"
+		},
+		{
+			"text": "amerikietis",
+			"pos": "noun"
+		},
+		{
+			"text": "amerikietė",
+			"pos": "noun"
+		},
+		{
+			"text": "kanadietis",
+			"pos": "noun"
+		},
+		{
+			"text": "kanadietė",
+			"pos": "noun"
+		},
+		{
+			"text": "kinas",
+			"pos": "noun"
+		},
+		{
+			"text": "kinė",
+			"pos": "noun"
+		},
+		{
+			"text": "japonas",
+			"pos": "noun"
+		},
+		{
+			"text": "japonė",
+			"pos": "noun"
+		},
+		{
+			"text": "indas",
+			"pos": "noun"
+		},
+		{
+			"text": "indė",
+			"pos": "noun"
+		},
+		{
+			"text": "brazilas",
+			"pos": "noun"
+		},
+		{
+			"text": "brazilė",
+			"pos": "noun"
+		},
+		{
+			"text": "australas",
+			"pos": "noun"
+		},
+		{
+			"text": "australė",
+			"pos": "noun"
+		}
+	]
+}

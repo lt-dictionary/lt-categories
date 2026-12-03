@@ -1,0 +1,128 @@
+{
+	"id": "ordinal-numbers",
+	"scheme": "topic",
+	"position": 1,
+	"names": {
+		"en": "Ordinal numbers",
+		"ru": "Порядковые числительные",
+		"lt": "Kelintiniai skaitvardžiai"
+	},
+	"members": [
+		{
+			"text": "pirmas",
+			"pos": "adjective"
+		},
+		{
+			"text": "antras",
+			"pos": "adjective"
+		},
+		{
+			"text": "trečias",
+			"pos": "adjective"
+		},
+		{
+			"text": "ketvirtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "penktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "šeštas",
+			"pos": "adjective"
+		},
+		{
+			"text": "septintas",
+			"pos": "adjective"
+		},
+		{
+			"text": "aštuntas",
+			"pos": "adjective"
+		},
+		{
+			"text": "devintas",
+			"pos": "adjective"
+		},
+		{
+			"text": "dešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "vienuoliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "dvyliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "tryliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "keturioliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "penkioliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "šešioliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "septynioliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "aštuonioliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "devynioliktas",
+			"pos": "adjective"
+		},
+		{
+			"text": "dvidešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "trisdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "keturiasdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "penkiasdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "šešiasdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "septyniasdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "aštuoniasdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "devyniasdešimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "šimtas",
+			"pos": "adjective"
+		},
+		{
+			"text": "tūkstantas",
+			"pos": "adjective"
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"id": "nationality-adjectives",
+	"scheme": "topic",
+	"position": 6,
+	"names": {
+		"en": "Nationality adjectives",
+		"ru": "Прилагательные национальностей",
+		"lt": "Tautybių būdvardžiai"
+	},
+	"members": [
+		{
+			"text": "lietùviškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "latviškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "estiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "lenkiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "baltarusiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "rusiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "airiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "austriškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "belgiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "bulgariškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "čekiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "daniškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "graikiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "ispaniškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "itališkas",
+			"pos": "adjective"
+		},
+		{
+			"text": "kiprietiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "kroatiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "liuksemburgietiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "maltietiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "nyderlandiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "portugališkas",
+			"pos": "adjective"
+		},
+		{
+			"text": "prancūziškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "rumuniškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "slovakiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "slovėniškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "suomiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "švediškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "vengriškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "vokiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "ukrainietiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "britiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "norvegiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "šveicariškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "amerikietiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "kanadietiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "kiniškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "japoniškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "indiškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "braziliškas",
+			"pos": "adjective"
+		},
+		{
+			"text": "australiškas",
+			"pos": "adjective"
+		}
+	]
+}

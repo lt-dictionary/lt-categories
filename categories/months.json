@@ -1,0 +1,60 @@
+{
+	"id": "months",
+	"scheme": "topic",
+	"position": 8,
+	"names": {
+		"en": "Months",
+		"ru": "Месяцы",
+		"lt": "Mėnesiai"
+	},
+	"members": [
+		{
+			"text": "sáusis",
+			"pos": "noun"
+		},
+		{
+			"text": "vasãris",
+			"pos": "noun"
+		},
+		{
+			"text": "kovas",
+			"pos": "noun"
+		},
+		{
+			"text": "balañdis",
+			"pos": "noun"
+		},
+		{
+			"text": "gegùžė",
+			"pos": "noun"
+		},
+		{
+			"text": "biržẽlis",
+			"pos": "noun"
+		},
+		{
+			"text": "líepa",
+			"pos": "noun"
+		},
+		{
+			"text": "rugpjū́tis",
+			"pos": "noun"
+		},
+		{
+			"text": "rugsė́jis",
+			"pos": "noun"
+		},
+		{
+			"text": "spãlis",
+			"pos": "noun"
+		},
+		{
+			"text": "lapkrìtis",
+			"pos": "noun"
+		},
+		{
+			"text": "gruodis",
+			"pos": "noun"
+		}
+	]
+}

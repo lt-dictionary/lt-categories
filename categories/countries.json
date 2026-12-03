@@ -1,0 +1,172 @@
+{
+	"id": "countries",
+	"scheme": "topic",
+	"position": 4,
+	"names": {
+		"en": "Countries",
+		"ru": "Страны",
+		"lt": "Šalys"
+	},
+	"members": [
+		{
+			"text": "Lietuva",
+			"pos": "noun"
+		},
+		{
+			"text": "Latvija",
+			"pos": "noun"
+		},
+		{
+			"text": "Estija",
+			"pos": "noun"
+		},
+		{
+			"text": "Lenkija",
+			"pos": "noun"
+		},
+		{
+			"text": "Baltarusija",
+			"pos": "noun"
+		},
+		{
+			"text": "Rusija",
+			"pos": "noun"
+		},
+		{
+			"text": "Airija",
+			"pos": "noun"
+		},
+		{
+			"text": "Austrija",
+			"pos": "noun"
+		},
+		{
+			"text": "Belgija",
+			"pos": "noun"
+		},
+		{
+			"text": "Bulgarija",
+			"pos": "noun"
+		},
+		{
+			"text": "Čekija",
+			"pos": "noun"
+		},
+		{
+			"text": "Danija",
+			"pos": "noun"
+		},
+		{
+			"text": "Graikija",
+			"pos": "noun"
+		},
+		{
+			"text": "Ispanija",
+			"pos": "noun"
+		},
+		{
+			"text": "Italija",
+			"pos": "noun"
+		},
+		{
+			"text": "Kipras",
+			"pos": "noun"
+		},
+		{
+			"text": "Kroatija",
+			"pos": "noun"
+		},
+		{
+			"text": "Liuksemburgas",
+			"pos": "noun"
+		},
+		{
+			"text": "Malta",
+			"pos": "noun"
+		},
+		{
+			"text": "Nyderlandai",
+			"pos": "noun"
+		},
+		{
+			"text": "Portugalija",
+			"pos": "noun"
+		},
+		{
+			"text": "Prancūzija",
+			"pos": "noun"
+		},
+		{
+			"text": "Rumunija",
+			"pos": "noun"
+		},
+		{
+			"text": "Slovakija",
+			"pos": "noun"
+		},
+		{
+			"text": "Slovėnija",
+			"pos": "noun"
+		},
+		{
+			"text": "Suomija",
+			"pos": "noun"
+		},
+		{
+			"text": "Švedija",
+			"pos": "noun"
+		},
+		{
+			"text": "Vengrija",
+			"pos": "noun"
+		},
+		{
+			"text": "Vokietija",
+			"pos": "noun"
+		},
+		{
+			"text": "Ukraina",
+			"pos": "noun"
+		},
+		{
+			"text": "Jungtinė Karalystė",
+			"pos": "noun"
+		},
+		{
+			"text": "Norvegija",
+			"pos": "noun"
+		},
+		{
+			"text": "Šveicarija",
+			"pos": "noun"
+		},
+		{
+			"text": "Jungtinės Amerikos Valstijos",
+			"pos": "noun"
+		},
+		{
+			"text": "Kanada",
+			"pos": "noun"
+		},
+		{
+			"text": "Kinija",
+			"pos": "noun"
+		},
+		{
+			"text": "Japonija",
+			"pos": "noun"
+		},
+		{
+			"text": "Indija",
+			"pos": "noun"
+		},
+		{
+			"text": "Brazilija",
+			"pos": "noun"
+		},
+		{
+			"text": "Australija",
+			"pos": "noun"
+		}
+	]
+}

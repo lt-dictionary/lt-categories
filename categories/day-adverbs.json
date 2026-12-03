@@ -1,0 +1,32 @@
+{
+	"id": "day-adverbs",
+	"scheme": "topic",
+	"position": 18,
+	"names": {
+		"en": "Yesterday, today, tomorrow",
+		"ru": "Вчера, сегодня, завтра",
+		"lt": "Vakar, šiandien, rytoj"
+	},
+	"members": [
+		{
+			"text": "užvakar",
+			"pos": "adverb"
+		},
+		{
+			"text": "vakar",
+			"pos": "adverb"
+		},
+		{
+			"text": "šiandien",
+			"pos": "adverb"
+		},
+		{
+			"text": "rytoj",
+			"pos": "adverb"
+		},
+		{
+			"text": "poryt",
+			"pos": "adverb"
+		}
+	]
+}

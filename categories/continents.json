@@ -1,0 +1,40 @@
+{
+	"id": "continents",
+	"scheme": "topic",
+	"position": 12,
+	"names": {
+		"en": "Continents",
+		"ru": "Континенты",
+		"lt": "Žemynai"
+	},
+	"members": [
+		{
+			"text": "Europa",
+			"pos": "noun"
+		},
+		{
+			"text": "Azija",
+			"pos": "noun"
+		},
+		{
+			"text": "Afrika",
+			"pos": "noun"
+		},
+		{
+			"text": "Šiaurės Amerika",
+			"pos": "noun"
+		},
+		{
+			"text": "Pietų Amerika",
+			"pos": "noun"
+		},
+		{
+			"text": "Australija",
+			"pos": "noun"
+		},
+		{
+			"text": "Antarktida",
+			"pos": "noun"
+		}
+	]
+}

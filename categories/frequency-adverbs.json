@@ -1,0 +1,32 @@
+{
+	"id": "frequency-adverbs",
+	"scheme": "topic",
+	"position": 19,
+	"names": {
+		"en": "How often",
+		"ru": "Как часто",
+		"lt": "Kaip dažnai"
+	},
+	"members": [
+		{
+			"text": "visadà",
+			"pos": "adverb"
+		},
+		{
+			"text": "dažnaĩ",
+			"pos": "adverb"
+		},
+		{
+			"text": "kar̃tais",
+			"pos": "adverb"
+		},
+		{
+			"text": "retaĩ",
+			"pos": "adverb"
+		},
+		{
+			"text": "niekadà",
+			"pos": "adverb"
+		}
+	]
+}

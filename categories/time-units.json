@@ -1,0 +1,40 @@
+{
+	"id": "time-units",
+	"scheme": "topic",
+	"position": 10,
+	"names": {
+		"en": "Units of time",
+		"ru": "Единицы времени",
+		"lt": "Laiko vienetai"
+	},
+	"members": [
+		{
+			"text": "sekundė",
+			"pos": "noun"
+		},
+		{
+			"text": "minutė",
+			"pos": "noun"
+		},
+		{
+			"text": "valanda",
+			"pos": "noun"
+		},
+		{
+			"text": "diena",
+			"pos": "noun"
+		},
+		{
+			"text": "savaitė",
+			"pos": "noun"
+		},
+		{
+			"text": "mėnuo",
+			"pos": "noun"
+		},
+		{
+			"text": "metai",
+			"pos": "noun"
+		}
+	]
+}

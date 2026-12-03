@@ -1,0 +1,56 @@
+{
+	"id": "pets",
+	"scheme": "topic",
+	"position": 16,
+	"names": {
+		"en": "Pets",
+		"ru": "Домашние животные",
+		"lt": "Naminiai gyvūnai"
+	},
+	"members": [
+		{
+			"text": "šuo",
+			"pos": "noun"
+		},
+		{
+			"text": "šuniukas",
+			"pos": "noun"
+		},
+		{
+			"text": "katė",
+			"pos": "noun"
+		},
+		{
+			"text": "katinas",
+			"pos": "noun"
+		},
+		{
+			"text": "kačiùkas",
+			"pos": "noun"
+		},
+		{
+			"text": "žuvytė",
+			"pos": "noun"
+		},
+		{
+			"text": "papūga",
+			"pos": "noun"
+		},
+		{
+			"text": "žiurkėnas",
+			"pos": "noun"
+		},
+		{
+			"text": "triušis",
+			"pos": "noun"
+		},
+		{
+			"text": "jūrų kiaulytė",
+			"pos": "noun"
+		},
+		{
+			"text": "vėžlys",
+			"pos": "noun"
+		}
+	]
+}

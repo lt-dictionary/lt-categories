@@ -1,0 +1,28 @@
+{
+	"id": "seasons",
+	"scheme": "topic",
+	"position": 9,
+	"names": {
+		"en": "Seasons",
+		"ru": "Времена года",
+		"lt": "Metų laikai"
+	},
+	"members": [
+		{
+			"text": "pavasaris",
+			"pos": "noun"
+		},
+		{
+			"text": "vasara",
+			"pos": "noun"
+		},
+		{
+			"text": "ruduo",
+			"pos": "noun"
+		},
+		{
+			"text": "žiema",
+			"pos": "noun"
+		}
+	]
+}

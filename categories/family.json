@@ -1,0 +1,108 @@
+{
+	"id": "family",
+	"scheme": "topic",
+	"position": 15,
+	"names": {
+		"en": "Family",
+		"ru": "Семья",
+		"lt": "Šeima"
+	},
+	"members": [
+		{
+			"text": "mama",
+			"pos": "noun"
+		},
+		{
+			"text": "tėtis",
+			"pos": "noun"
+		},
+		{
+			"text": "motina",
+			"pos": "noun"
+		},
+		{
+			"text": "tėvas",
+			"pos": "noun"
+		},
+		{
+			"text": "tėvai",
+			"pos": "noun"
+		},
+		{
+			"text": "sūnus",
+			"pos": "noun"
+		},
+		{
+			"text": "duktė",
+			"pos": "noun"
+		},
+		{
+			"text": "brolis",
+			"pos": "noun"
+		},
+		{
+			"text": "sesuo",
+			"pos": "noun"
+		},
+		{
+			"text": "senelis",
+			"pos": "noun"
+		},
+		{
+			"text": "senelė",
+			"pos": "noun"
+		},
+		{
+			"text": "močiutė",
+			"pos": "noun"
+		},
+		{
+			"text": "anūkas",
+			"pos": "noun"
+		},
+		{
+			"text": "anūkė",
+			"pos": "noun"
+		},
+		{
+			"text": "dėdė",
+			"pos": "noun"
+		},
+		{
+			"text": "teta",
+			"pos": "noun"
+		},
+		{
+			"text": "pusbrolis",
+			"pos": "noun"
+		},
+		{
+			"text": "pusseserė",
+			"pos": "noun"
+		},
+		{
+			"text": "sūnėnas",
+			"pos": "noun"
+		},
+		{
+			"text": "dukterėčia",
+			"pos": "noun"
+		},
+		{
+			"text": "vyras",
+			"pos": "noun"
+		},
+		{
+			"text": "žmona",
+			"pos": "noun"
+		},
+		{
+			"text": "uošvis",
+			"pos": "noun"
+		},
+		{
+			"text": "uošvė",
+			"pos": "noun"
+		}
+	]
+}

@@ -1,0 +1,124 @@
+{
+	"id": "body-parts",
+	"scheme": "topic",
+	"position": 17,
+	"names": {
+		"en": "Parts of the body",
+		"ru": "Части тела",
+		"lt": "Kūno dalys"
+	},
+	"members": [
+		{
+			"text": "galva",
+			"pos": "noun"
+		},
+		{
+			"text": "plaukai",
+			"pos": "noun"
+		},
+		{
+			"text": "veidas",
+			"pos": "noun"
+		},
+		{
+			"text": "akis",
+			"pos": "noun"
+		},
+		{
+			"text": "ausis",
+			"pos": "noun"
+		},
+		{
+			"text": "nosis",
+			"pos": "noun"
+		},
+		{
+			"text": "burna",
+			"pos": "noun"
+		},
+		{
+			"text": "lūpa",
+			"pos": "noun"
+		},
+		{
+			"text": "dantis",
+			"pos": "noun"
+		},
+		{
+			"text": "liežuvis",
+			"pos": "noun"
+		},
+		{
+			"text": "kaklas",
+			"pos": "noun"
+		},
+		{
+			"text": "petys",
+			"pos": "noun"
+		},
+		{
+			"text": "ranka",
+			"pos": "noun"
+		},
+		{
+			"text": "alkūnė",
+			"pos": "noun"
+		},
+		{
+			"text": "pirštas",
+			"pos": "noun"
+		},
+		{
+			"text": "nugara",
+			"pos": "noun"
+		},
+		{
+			"text": "krūtinė",
+			"pos": "noun"
+		},
+		{
+			"text": "pilvas",
+			"pos": "noun"
+		},
+		{
+			"text": "koja",
+			"pos": "noun"
+		},
+		{
+			"text": "kelis",
+			"pos": "noun"
+		},
+		{
+			"text": "pėda",
+			"pos": "noun"
+		},
+		{
+			"text": "oda",
+			"pos": "noun"
+		},
+		{
+			"text": "smegenys",
+			"pos": "noun"
+		},
+		{
+			"text": "širdis",
+			"pos": "noun"
+		},
+		{
+			"text": "plaučiai",
+			"pos": "noun"
+		},
+		{
+			"text": "skrandis",
+			"pos": "noun"
+		},
+		{
+			"text": "kepenys",
+			"pos": "noun"
+		},
+		{
+			"text": "inkstas",
+			"pos": "noun"
+		}
+	]
+}

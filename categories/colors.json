@@ -1,0 +1,80 @@
+{
+	"id": "colors",
+	"scheme": "topic",
+	"position": 2,
+	"names": {
+		"en": "Colors",
+		"ru": "Цвета",
+		"lt": "Spalvos"
+	},
+	"members": [
+		{
+			"text": "juodas",
+			"pos": "adjective"
+		},
+		{
+			"text": "baltas",
+			"pos": "adjective"
+		},
+		{
+			"text": "raudonas",
+			"pos": "adjective"
+		},
+		{
+			"text": "žalias",
+			"pos": "adjective"
+		},
+		{
+			"text": "mėlynas",
+			"pos": "adjective"
+		},
+		{
+			"text": "geltonas",
+			"pos": "adjective"
+		},
+		{
+			"text": "pilkas",
+			"pos": "adjective"
+		},
+		{
+			"text": "rudas",
+			"pos": "adjective"
+		},
+		{
+			"text": "rožinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "oranžinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "violetinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "purpurinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "žydras",
+			"pos": "adjective"
+		},
+		{
+			"text": "raũsvas",
+			"pos": "adjective"
+		},
+		{
+			"text": "gelsvas",
+			"pos": "adjective"
+		},
+		{
+			"text": "melsvas",
+			"pos": "adjective"
+		},
+		{
+			"text": "žalsvas",
+			"pos": "adjective"
+		}
+	]
+}

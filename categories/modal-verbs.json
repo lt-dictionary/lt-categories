@@ -1,0 +1,32 @@
+{
+	"id": "modal-verbs",
+	"scheme": "topic",
+	"position": 20,
+	"names": {
+		"en": "Modal verbs",
+		"ru": "Модальные глаголы",
+		"lt": "Modaliniai veiksmažodžiai"
+	},
+	"members": [
+		{
+			"text": "galėti",
+			"pos": "verb"
+		},
+		{
+			"text": "turėti",
+			"pos": "verb"
+		},
+		{
+			"text": "norėti",
+			"pos": "verb"
+		},
+		{
+			"text": "reikėti",
+			"pos": "verb"
+		},
+		{
+			"text": "privalėti",
+			"pos": "verb"
+		}
+	]
+}

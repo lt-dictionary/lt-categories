@@ -1,0 +1,44 @@
+{
+	"id": "planets",
+	"scheme": "topic",
+	"position": 13,
+	"names": {
+		"en": "Planets",
+		"ru": "Планеты",
+		"lt": "Planetos"
+	},
+	"members": [
+		{
+			"text": "Merkurijus",
+			"pos": "noun"
+		},
+		{
+			"text": "Venera",
+			"pos": "noun"
+		},
+		{
+			"text": "Žemė",
+			"pos": "noun"
+		},
+		{
+			"text": "Marsas",
+			"pos": "noun"
+		},
+		{
+			"text": "Jupiteris",
+			"pos": "noun"
+		},
+		{
+			"text": "Saturnas",
+			"pos": "noun"
+		},
+		{
+			"text": "Uranas",
+			"pos": "noun"
+		},
+		{
+			"text": "Neptūnas",
+			"pos": "noun"
+		}
+	]
+}

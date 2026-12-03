@@ -1,0 +1,72 @@
+{
+	"id": "materials",
+	"scheme": "topic",
+	"position": 3,
+	"names": {
+		"en": "Materials",
+		"ru": "Материалы",
+		"lt": "Medžiagos"
+	},
+	"members": [
+		{
+			"text": "medìnis",
+			"pos": "adjective"
+		},
+		{
+			"text": "akmeninis",
+			"pos": "adjective"
+		},
+		{
+			"text": "geležinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "plieninis",
+			"pos": "adjective"
+		},
+		{
+			"text": "varinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "auksìnis",
+			"pos": "adjective"
+		},
+		{
+			"text": "sidabrinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "stiklinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "popierinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "plastikinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "molinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "ódinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "šilkinis",
+			"pos": "adjective"
+		},
+		{
+			"text": "lininis",
+			"pos": "adjective"
+		},
+		{
+			"text": "medvilninis",
+			"pos": "adjective"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"id": "people",
+	"scheme": "topic",
+	"position": 14,
+	"names": {
+		"en": "People",
+		"ru": "Люди",
+		"lt": "Žmonės"
+	},
+	"members": [
+		{
+			"text": "žmogus",
+			"pos": "noun"
+		},
+		{
+			"text": "moteris",
+			"pos": "noun"
+		},
+		{
+			"text": "vyras",
+			"pos": "noun"
+		},
+		{
+			"text": "vaikas",
+			"pos": "noun"
+		},
+		{
+			"text": "draugas",
+			"pos": "noun"
+		},
+		{
+			"text": "draugė",
+			"pos": "noun"
+		}
+	]
+}

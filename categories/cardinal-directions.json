@@ -1,0 +1,28 @@
+{
+	"id": "cardinal-directions",
+	"scheme": "topic",
+	"position": 11,
+	"names": {
+		"en": "Cardinal directions",
+		"ru": "Стороны света",
+		"lt": "Pasaulio kryptys"
+	},
+	"members": [
+		{
+			"text": "šiaurė",
+			"pos": "noun"
+		},
+		{
+			"text": "pietūs",
+			"pos": "noun"
+		},
+		{
+			"text": "rytai",
+			"pos": "noun"
+		},
+		{
+			"text": "vakarai",
+			"pos": "noun"
+		}
+	]
+}
