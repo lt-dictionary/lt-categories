@@ -1,0 +1,28 @@
+{
+	"id": "cities",
+	"scheme": "topic",
+	"position": 22,
+	"names": {
+		"en": "Cities",
+		"ru": "Города",
+		"lt": "Miestai"
+	},
+	"members": [
+		{
+			"text": "Vilnius",
+			"pos": "noun"
+		},
+		{
+			"text": "Kaunas",
+			"pos": "noun"
+		},
+		{
+			"text": "Klaipėda",
+			"pos": "noun"
+		},
+		{
+			"text": "Palanga",
+			"pos": "noun"
+		}
+	]
+}
