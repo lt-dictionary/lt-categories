@@ -1,0 +1,52 @@
+{
+	"id": "pronouns",
+	"scheme": "topic",
+	"position": 21,
+	"names": {
+		"en": "Pronouns",
+		"ru": "Местоимения",
+		"lt": "Įvardžiai"
+	},
+	"members": [
+		{
+			"text": "aš",
+			"pos": "pronoun"
+		},
+		{
+			"text": "tu",
+			"pos": "pronoun"
+		},
+		{
+			"text": "jis",
+			"pos": "pronoun"
+		},
+		{
+			"text": "mes",
+			"pos": "pronoun"
+		},
+		{
+			"text": "jūs",
+			"pos": "pronoun"
+		},
+		{
+			"text": "šis",
+			"pos": "pronoun"
+		},
+		{
+			"text": "tas",
+			"pos": "pronoun"
+		},
+		{
+			"text": "kitas",
+			"pos": "pronoun"
+		},
+		{
+			"text": "pats",
+			"pos": "pronoun"
+		},
+		{
+			"text": "kuris",
+			"pos": "pronoun"
+		}
+	]
+}
